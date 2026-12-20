@@ -1,16 +1,23 @@
-## Hi there 👋
+Xin chào! 👋 Mình là Đặng Tiến Dũng
 
-<!--
-**dungdeptrai2008A/dungdeptrai2008A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Giới thiệu bản thân
+- Sinh viên Trường Đại học Giao thông Vận tải (UTC).
+- Ngành học: Công nghệ thông tin.
+- Định hướng nghề nghiệp: Kỹ sư kiểm thử phần mềm (Software Tester).
+- Yêu thích công nghệ và tìm hiểu cách phát hiện lỗi phần mềm.
 
-Here are some ideas to get you started:
+Kỹ năng đang học 📚
+- Ngôn ngữ lập trình C.
+- Python cơ bản.
+- SQL và cơ sở dữ liệu.
+- Kiểm thử phần mềm.
+- Tiếng Anh chuyên ngành CNTT.
+- Git và GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Công cụ muốn tìm hiểu 🛠️
+- Selenium
+- Postman
+- Jira
+
+Mục tiêu nghề nghiệp 🎯
+Trở thành kỹ sư kiểm thử phần mềm chuyên nghiệp, có khả năng kiểm thử thủ công và kiểm thử tự động.
